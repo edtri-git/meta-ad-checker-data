@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:23:44.292Z",
+  "generatedAt": "2026-11-28T17:23:52.704Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2002,6 +2002,15 @@
     {
       "platform": "Meta",
       "name": "United Kingdom | Remarketing | Static Ads | Fiji | Tiktok Video 1 | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United Kingdom | Remarketing | Static Ads | Fiji | Video | Generic Video 2 | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
