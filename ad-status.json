@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:23:45.157Z",
+  "generatedAt": "2026-11-29T20:23:44.928Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2232,6 +2232,15 @@
       "endDate": "2026-11-29",
       "action": "PAUSE",
       "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Singapore | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Cyber Monday Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
