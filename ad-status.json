@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:23:43.493Z",
+  "generatedAt": "2026-11-29T06:23:56.225Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2667,6 +2667,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "AU to FJ | BFCM 24 Hr Sale Nov 2026 | SIA | 27/11/26",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "AU to FJ | BFCM Sale Nov 2026 | SIA | 25/11/26 - 29/11/26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -3000,6 +3009,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "JP to AU | Non Sale | SIA | Always On | JP",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3064,6 +3082,15 @@
     {
       "platform": "Pinterest",
       "name": "NZ to CA | SIA | Non Sale | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "NZ to FJ | Awareness | Non Sale | Sep 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
