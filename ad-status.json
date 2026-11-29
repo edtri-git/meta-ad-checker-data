@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:23:50.554Z",
+  "generatedAt": "2026-11-29T15:23:48.259Z",
   "ads": [
     {
       "platform": "Meta",
@@ -27,6 +27,15 @@
       "endDate": "2026-11-29",
       "action": "PAUSE",
       "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -93,6 +102,42 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | business class",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | couple",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | OOL BFCM Sale Nov 2026 OOL | Start=25-11-26 | End=29-11-26 | 2 friends",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -138,12 +183,30 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | Video | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | flexible | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "PAUSE",
       "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | flexible | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -228,6 +291,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | Carousel | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Reach | Static Ads | Fiji | SIA | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26 | business class",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -264,6 +336,42 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | business class",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | couple",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Reach | Static Ads | Fiji | Video | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -273,12 +381,30 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | Video | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Reach | Static Ads | Fiji | flexible | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "PAUSE",
       "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | flexible | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -345,6 +471,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | Carousel | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Remarketing | Static Ads | Fiji | SIA | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26 | business class",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -381,6 +516,24 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | couple",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Remarketing | Static Ads | Fiji | Video | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -396,6 +549,15 @@
       "endDate": "2026-11-29",
       "action": "PAUSE",
       "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | flexible | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1510,6 +1672,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | Fiji | Carousel | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
       "action": "KEEP ACTIVE",
       "note": ""
     },
