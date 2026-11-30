@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:23:44.864Z",
+  "generatedAt": "2026-11-30T08:23:44.786Z",
   "ads": [
     {
       "platform": "Meta",
@@ -723,12 +723,30 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
     },
     {
       "platform": "Meta",
@@ -768,12 +786,57 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | business class",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | couple",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Video | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Video | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
     },
     {
       "platform": "Meta",
@@ -813,12 +876,30 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | Carousel | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Reach | Static Ads | Fiji | Flexible | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | Flexible | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
     },
     {
       "platform": "Meta",
@@ -858,12 +939,57 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | business class",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | couple",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Reach | Static Ads | Fiji | Video | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | Video | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
     },
     {
       "platform": "Meta",
@@ -921,12 +1047,30 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | Carousel | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Remarketing | Static Ads | Fiji | Flexible | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | Flexible | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
     },
     {
       "platform": "Meta",
@@ -966,12 +1110,48 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | couple",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26 | generic fa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Remarketing | Static Ads | Fiji | Video | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
       "endDate": "2026-11-29",
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | Video | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "CHECK NAME",
+      "note": "Sale window starts 2026-11-30 but ad already has impressions"
     },
     {
       "platform": "Meta",
@@ -2910,25 +3090,16 @@
     },
     {
       "platform": "TikTok",
-      "name": "BLACK FRIDAY SALE_NZ to FJ_(9.16)_qSRVvNJM.mp4_NZ to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
+      "name": "CYBER MONDAY SALE_NZ to FJ_30sec_(9.16)(1)_SMn7F6mX.mp4_NZ to FJ | Cyber Monday Sale Nov 2026 | 15 sec | 30/11/26 - 03/12/26",
       "type": "DATED SALE",
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "TikTok",
-      "name": "2_1Q2IcvpW.mp4_CA to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "TikTok",
-      "name": "1_mb9ZnwVo.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
+      "name": "2_1Q2IcvpW.mp4_CA to FJ | Non Sale | 15 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -2946,15 +3117,6 @@
     },
     {
       "platform": "TikTok",
-      "name": "download(1)_98M0aIsK.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
       "name": "2_1Q2IcvpW.mp4_2_1Q2IcvpW.mp4_2_r5PDmCxB.mp4_Australia Tiktok 3",
       "type": "MALFORMED NAME",
       "startDate": null,
@@ -2964,25 +3126,7 @@
     },
     {
       "platform": "TikTok",
-      "name": "BLACK FRIDAY SALE_AUST to FJ_(9.16)_WCzvKq3j.mp4_AU to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
-      "type": "DATED SALE",
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "TikTok",
-      "name": "BLACK FRIDAY SALE_CANADA to FJ_(9.16)_Kndur7li.mp4_CA to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
-      "type": "DATED SALE",
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "TikTok",
-      "name": "1_mb9ZnwVo.mp4_CA to FJ | Non Sale | 30 sec | Always on",
+      "name": "download(1)_98M0aIsK.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -2991,52 +3135,7 @@
     },
     {
       "platform": "TikTok",
-      "name": "3_XqFvOZu5.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "2_1Q2IcvpW.mp4",
-      "type": "MALFORMED NAME",
-      "startDate": null,
-      "endDate": null,
-      "action": "CHECK NAME",
-      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
-    },
-    {
-      "platform": "TikTok",
-      "name": "US to FJ | Non Sale | 15 sec | Always on_2_1Q2IcvpW.mp4",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "BLACK FRIDAY SALE_USA to FJ_(9.16)_1kZvrs69.mp4_US to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
-      "type": "DATED SALE",
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "TikTok",
-      "name": "1_mb9ZnwVo.mp4_AU to FJ | Non Sale | 30 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "US to AU | Gold Coast | Non Sale | 30 sec | Always on_ONLINE_WF_Intbound_FJ - OOL(9.16)_lHc9wdfV.mp4",
+      "name": "1_mb9ZnwVo.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -3054,7 +3153,124 @@
     },
     {
       "platform": "TikTok",
+      "name": "BLACK FRIDAY SALE_NZ to FJ_(9.16)_qSRVvNJM.mp4_NZ to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-29",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "TikTok",
+      "name": "1_mb9ZnwVo.mp4_CA to FJ | Non Sale | 30 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "BLACK FRIDAY SALE_AUST to FJ_(9.16)_WCzvKq3j.mp4_AU to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-29",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "TikTok",
+      "name": "3_XqFvOZu5.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
       "name": "download(1)_vCXYeHmh.mp4_AU to FJ | Non Sale | 30 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "CYBER MONDAY SALE_AUST to FJ_30sec_(9.16)_T28ISRPg.mp4_AU to FJ | Cyber Monday Sale Nov 2026 | 15 sec | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "1_mb9ZnwVo.mp4_AU to FJ | Non Sale | 30 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "BLACK FRIDAY SALE_CANADA to FJ_(9.16)_Kndur7li.mp4_CA to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-29",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "TikTok",
+      "name": "US to FJ | Non Sale | 15 sec | Always on_2_1Q2IcvpW.mp4",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "2_1Q2IcvpW.mp4_AU to FJ | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "US to AU | Gold Coast | Non Sale | 30 sec | Always on_ONLINE_WF_Intbound_FJ - OOL(9.16)_lHc9wdfV.mp4",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "BLACK FRIDAY SALE_USA to FJ_(9.16)_1kZvrs69.mp4_US to FJ | BFCM Sale Nov 2026 | 15 sec | 25/11/26 - 29/11/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-29",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-11-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "TikTok",
+      "name": "2_1Q2IcvpW.mp4",
+      "type": "MALFORMED NAME",
+      "startDate": null,
+      "endDate": null,
+      "action": "CHECK NAME",
+      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
+    },
+    {
+      "platform": "TikTok",
+      "name": "download(1)_98M0aIsK.mp4_US to FJ | Non Sale | 15 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -3072,25 +3288,7 @@
     },
     {
       "platform": "TikTok",
-      "name": "download(1)_98M0aIsK.mp4_US to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
       "name": "3_XqFvOZu5.mp4_AU to FJ | Non Sale | 30 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "2_1Q2IcvpW.mp4_AU to FJ | Non Sale | 15 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -3112,6 +3310,24 @@
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "CYBER MONDAY SALE_CANADA to FJ_30sec_(9.16)_ND8nKIzb.mp4_CA to FJ | Cyber Monday Sale Nov 2026 | 15 sec | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "CYBER MONDAY SALE_USA to FJ_30sec_(9.16)_qfVnL9o3.mp4_US to FJ | Cyber Monday Sale Nov 2026 | 15 sec | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -3157,6 +3373,24 @@
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "AU to FJ | Cyber Monday Sale Nov 2026 | SIA | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "AU to FJ | Cyber Monday Sale Nov 2026 | Vid | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -3387,6 +3621,24 @@
     },
     {
       "platform": "Pinterest",
+      "name": "CA to FJ | Cyber Monday Sale Nov 2026 | SIA | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "CA to FJ | Cyber Monday Sale Nov 2026 | Vid | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "CA to FJ | Non Sale | July 2025 | Vid | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3441,15 +3693,6 @@
     },
     {
       "platform": "Pinterest",
-      "name": "Capital Picture - Explore Australia | 2026",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
       "name": "Consideration Ad | Be Fiji Happy",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3468,25 +3711,7 @@
     },
     {
       "platform": "Pinterest",
-      "name": "Conversions | ?????????",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
       "name": "DFW to FJ | Non Sale | July 2025 | Video | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -3585,6 +3810,24 @@
     },
     {
       "platform": "Pinterest",
+      "name": "NZ to FJ | Cyber Monday Sale Nov 2026 | SIA | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "NZ to FJ | Cyber Monday Sale Nov 2026 | Vid | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "NZ to FJ | Non Sale | July 2025 | Video | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3648,6 +3891,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "Sep 2024 Sale | Ends on 13/10/24",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "US to AU | BFCM Sale Nov 2026 | SIA | 25/11/26 - 29/11/26 | RT",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -3693,6 +3945,24 @@
     },
     {
       "platform": "Pinterest",
+      "name": "US to FJ | Cyber Monday Sale Nov 2026 | SIA | 30/11/26 - 03/12/26 | RT",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "US to FJ | Cyber Monday Sale Nov 2026 | Vid | 30/11/26 - 03/12/26 | RT",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "US to FJ | Non Sale | July 2025 | Video | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3733,15 +4003,6 @@
       "type": "DATED SALE",
       "startDate": "2026-11-11",
       "endDate": "2026-12-03",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "Video completion Ad | Be Fiji Happy",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
