@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:23:43.780Z",
+  "generatedAt": "2026-11-30T01:23:44.215Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1336,6 +1336,15 @@
     {
       "platform": "Meta",
       "name": "Japan | Reach | Static Ads | Fiji | Video | Destination Shift | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Japan | Remarketing | Static Ads | Australia | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
