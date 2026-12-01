@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:23:45.195Z",
+  "generatedAt": "2026-12-01T07:23:51.144Z",
   "ads": [
     {
       "platform": "Meta",
@@ -795,6 +795,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Fiji | Prospecting | Static Ads | International | Carousel | All Markets | Christmas Sale Dec 2026 | Start=01-12-26 | End=21-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-21",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Fiji | Prospecting | Static Ads | International | Carousel | Asia | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -817,6 +826,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Fiji | Prospecting | Static Ads | International | SIA | All Markets | Christmas Sale Dec 2026 | Start=01-12-26 | End=21-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-21",
       "action": "KEEP ACTIVE",
       "note": ""
     },
