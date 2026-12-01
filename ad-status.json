@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:23:54.960Z",
+  "generatedAt": "2026-12-01T01:23:46.467Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2118,6 +2118,15 @@
     },
     {
       "platform": "Meta",
+      "name": "United States | Reach | Static Ads | Fiji | Flexible | Cyber Monday Sale Nov 2026 | Start=30-11-26 | End=03-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "United States | Reach | Static Ads | Fiji | SIA | BFCM Sale Nov 2026 | Start=25-11-26 | End=29-11-26 | business class",
       "type": "DATED SALE",
       "startDate": "2026-11-25",
@@ -2230,6 +2239,24 @@
       "type": "DATED SALE",
       "startDate": "2026-11-11",
       "endDate": "2026-12-04",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Remarkerting | Static Ads | Australia | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Remarketing | Static Ads | Australia | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
