@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:24:05.398Z",
+  "generatedAt": "2026-12-01T19:24:42.685Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2811,6 +2811,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "Capital Picture - Explore Australia | 2026",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "Consideration Ad | Be Fiji Happy",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3040,6 +3049,15 @@
       "type": "DATED SALE",
       "startDate": "2026-11-11",
       "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Video completion Ad | Be Fiji Happy",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
