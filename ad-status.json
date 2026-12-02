@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:23:58.151Z",
+  "generatedAt": "2026-12-02T23:23:46.251Z",
   "ads": [
     {
       "platform": "Meta",
@@ -864,6 +864,15 @@
       "endDate": "2026-12-02",
       "action": "PAUSE",
       "note": "Sale window ended 2026-12-02 but ad still has recent impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Hong Kong | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -2875,6 +2884,15 @@
     {
       "platform": "Pinterest",
       "name": "DFW to FJ | Non Sale | July 2025 | Video | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
