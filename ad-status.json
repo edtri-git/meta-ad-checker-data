@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:23:54.077Z",
+  "generatedAt": "2026-12-02T14:23:45.487Z",
   "ads": [
     {
       "platform": "Meta",
@@ -891,6 +891,15 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Hong Kong | Remarketing | Static Ads | Fiji | Carousel | Global Sale Q4 Oct 2026 | Start=14-10-26 | End=02-12-26 | rt",
+      "type": "DATED SALE",
+      "startDate": "2026-10-14",
+      "endDate": "2026-12-02",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-02 but ad still has recent impressions"
     },
     {
       "platform": "Meta",
@@ -2032,6 +2041,15 @@
       "type": "DATED SALE",
       "startDate": "2026-11-30",
       "endDate": "2026-12-03",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Remarketing | Static Ads | New Zealand | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
