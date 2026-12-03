@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:23:45.763Z",
+  "generatedAt": "2026-12-03T08:23:45.018Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1525,6 +1525,15 @@
     {
       "platform": "Meta",
       "name": "New Zealand | Remarketing | Static Ads | Singapore | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "New Zealand | Remarketing | Static Ads | Tourism Fiji | WHCN | Fiji | SIA | Non Sale | Always On | 7th heaven",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
