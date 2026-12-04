@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:23:47.739Z",
+  "generatedAt": "2026-12-04T13:23:43.729Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2986,8 +2986,8 @@
       "type": "DATED SALE",
       "startDate": "2026-11-11",
       "endDate": "2026-12-04",
-      "action": "KEEP ACTIVE",
-      "note": ""
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-04 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
@@ -2995,8 +2995,8 @@
       "type": "DATED SALE",
       "startDate": "2026-11-11",
       "endDate": "2026-12-04",
-      "action": "KEEP ACTIVE",
-      "note": ""
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-04 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
@@ -3004,8 +3004,8 @@
       "type": "DATED SALE",
       "startDate": "2026-11-11",
       "endDate": "2026-12-04",
-      "action": "KEEP ACTIVE",
-      "note": ""
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-04 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
@@ -3211,8 +3211,8 @@
       "type": "DATED SALE",
       "startDate": "2026-11-11",
       "endDate": "2026-12-04",
-      "action": "KEEP ACTIVE",
-      "note": ""
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-04 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
