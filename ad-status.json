@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:23:43.963Z",
+  "generatedAt": "2026-12-04T00:23:50.269Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2493,6 +2493,15 @@
       "endDate": "2026-12-03",
       "action": "PAUSE",
       "note": "Sale window ended 2026-12-03 but ad still has recent impressions"
+    },
+    {
+      "platform": "Meta",
+      "name": "Singapore | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | 2 Bikes",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
