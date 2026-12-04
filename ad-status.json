@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:23:47.581Z",
+  "generatedAt": "2026-12-04T04:23:44.270Z",
   "ads": [
     {
       "platform": "Meta",
@@ -3721,6 +3721,15 @@
     {
       "platform": "Pinterest",
       "name": "US to FJ | Non Sale | Oct 2026 | SIA | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "US to FJ | Performance + | Non Sale | Oct 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
