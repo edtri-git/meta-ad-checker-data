@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:23:48.526Z",
+  "generatedAt": "2026-12-07T22:23:44.862Z",
   "ads": [
     {
       "platform": "Meta",
@@ -3321,6 +3321,15 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Dallas Bau Ads 2024",
+      "type": "MALFORMED NAME",
+      "startDate": null,
+      "endDate": null,
+      "action": "CHECK NAME",
+      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
     },
     {
       "platform": "Pinterest",
