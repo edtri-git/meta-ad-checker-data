@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:23:45.081Z",
+  "generatedAt": "2026-12-07T14:23:44.080Z",
   "ads": [
     {
       "platform": "Meta",
@@ -16,6 +16,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -48,6 +57,33 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | generic",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | villa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -70,6 +106,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | flexible | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -156,6 +201,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | Carousel | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Reach | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -169,6 +223,33 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | generic",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | villa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -214,6 +295,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Reach | Static Ads | Fiji | flexible | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -282,6 +372,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | Carousel | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Australia | Remarketing | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -313,6 +412,33 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | culture",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | generic",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26 | villa",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -358,6 +484,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | flexible | Flash Sale Dec 2026 | Start=08-11-26 | End=15-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-15",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -1875,6 +2010,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Pacific Islands | Solomon Islands | Prospecting | Static Ads | New Zealand | SIA | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Pacific Islands | Solomon Islands | Prospecting | Static Ads | United States | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -2524,6 +2668,15 @@
     {
       "platform": "Meta",
       "name": "United States | Sales | Static Ads | Fiji | Audience Segment | High Networth | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Sales | Static Ads | Fiji | Audience Segment | SFO Audience | All SFO | SIA | Non Sale | Always On | couple",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
