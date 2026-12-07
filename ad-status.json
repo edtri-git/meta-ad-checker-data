@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:23:46.100Z",
+  "generatedAt": "2026-12-07T13:23:45.081Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1240,8 +1240,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1285,8 +1285,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1294,8 +1294,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1303,8 +1303,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1312,8 +1312,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1573,8 +1573,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1582,8 +1582,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1591,8 +1591,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1600,8 +1600,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -1609,8 +1609,8 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
-      "action": "CHECK NAME",
-      "note": "Sale window starts 2026-12-08 but ad already has impressions"
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Meta",
@@ -2380,6 +2380,15 @@
     {
       "platform": "Meta",
       "name": "United States | Remarketing | Static Ads | Fiji | Netflix Video | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | West | 2 Bikes",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
