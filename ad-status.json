@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:23:44.096Z",
+  "generatedAt": "2026-12-07T00:23:44.476Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2011,6 +2011,15 @@
     {
       "platform": "Meta",
       "name": "Singapore | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Singapore | Remarketing | Static Ads | Fiji | Tiktok Video 1 | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
