@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:23:50.151Z",
+  "generatedAt": "2026-12-08T23:23:45.596Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2551,6 +2551,15 @@
     {
       "platform": "Pinterest",
       "name": "US to FJ | Non Sale | Vid | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Video completion Ad | Be Fiji Happy",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
