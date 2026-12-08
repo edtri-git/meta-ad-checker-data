@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:23:43.584Z",
+  "generatedAt": "2026-12-08T06:23:50.302Z",
   "ads": [
     {
       "platform": "Meta",
@@ -3432,6 +3432,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "Dallas Bau Ads 2024",
       "type": "MALFORMED NAME",
       "startDate": null,
@@ -3495,6 +3504,24 @@
     },
     {
       "platform": "Pinterest",
+      "name": "NZ to FJ | Awareness | Non Sale | Sep 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "NZ to FJ | Cyber Monday Sale Nov 2026 | Vid | 30/11/26 - 03/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-03",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-03 but ad still has recent impressions"
+    },
+    {
+      "platform": "Pinterest",
       "name": "NZ to FJ | Flash Sale Dec 2026 | SIA | 08/12/26 - 15/12/26",
       "type": "DATED SALE",
       "startDate": "2026-12-08",
@@ -3541,6 +3568,15 @@
     {
       "platform": "Pinterest",
       "name": "NZ to US | Non Sale | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "US to FJ | Consideration | Non Sale | SIA | Always on | Paddleboarding",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
