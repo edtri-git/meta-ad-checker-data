@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:23:45.596Z",
+  "generatedAt": "2026-12-09T00:23:43.437Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1786,6 +1786,15 @@
     {
       "platform": "Meta",
       "name": "United States | Remarkerting | Static Ads | Australia | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Remarketing | Static Ads | Australia | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
