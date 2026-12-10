@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:23:43.973Z",
+  "generatedAt": "2026-12-10T16:23:43.519Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1506,6 +1506,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Singapore | Remarketing | Static Ads | Fiji | Flexible | Flash Sale Dec 2026 | Start=08-12-26 | End=15-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Singapore | Remarketing | Static Ads | Fiji | SIA | Flash Sale Dec 2026 | Start=08-12-26 | End=15-12-26 | villa",
       "type": "DATED SALE",
       "startDate": "2026-12-08",
@@ -2221,6 +2230,15 @@
       "type": "DATED SALE",
       "startDate": "2026-12-08",
       "endDate": "2026-12-15",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "CA to FJ | Non Sale | July 2025 | SIA | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
