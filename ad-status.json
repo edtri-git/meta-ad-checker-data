@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:23:58.543Z",
+  "generatedAt": "2026-12-11T16:23:43.944Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1731,6 +1731,15 @@
     },
     {
       "platform": "Meta",
+      "name": "United States | Remarketing | Static Ads | New Zealand | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "United States | Remarketing | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -2190,6 +2199,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "CA to FJ | Non Sale | July 2025 | SIA | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "CA to FJ | Non Sale | July 2025 | Vid | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -2286,6 +2304,15 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "July 2024 Sale Japanese",
+      "type": "MALFORMED NAME",
+      "startDate": null,
+      "endDate": null,
+      "action": "CHECK NAME",
+      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
     },
     {
       "platform": "Pinterest",
