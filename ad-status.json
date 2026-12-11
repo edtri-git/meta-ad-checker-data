@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:23:45.827Z",
+  "generatedAt": "2026-12-11T08:23:47.016Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2434,6 +2434,15 @@
     {
       "platform": "Pinterest",
       "name": "DFW to FJ | Non Sale | July 2025 | Video | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
