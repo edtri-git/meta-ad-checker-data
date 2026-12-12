@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:24:03.617Z",
+  "generatedAt": "2026-12-12T04:23:43.675Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2349,6 +2349,15 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Global Sale May 2024",
+      "type": "MALFORMED NAME",
+      "startDate": null,
+      "endDate": null,
+      "action": "CHECK NAME",
+      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
     },
     {
       "platform": "Pinterest",
