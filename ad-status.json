@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:23:46.019Z",
+  "generatedAt": "2026-12-13T20:23:43.999Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1569,6 +1569,15 @@
     },
     {
       "platform": "Meta",
+      "name": "United Kingdom | Remarketing | Static Ads | Fiji | Video | Generic Video 2 | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "United States | Advantage+ | Prospecting | Static Ads | Australia | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -2281,6 +2290,15 @@
     {
       "platform": "Pinterest",
       "name": "Consideration Ad | Shades of Fiji Happiness",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Conversions | Fiji Airways on Sale 30 Oct - 22 Nov | 1",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
