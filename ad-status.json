@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:23:44.471Z",
+  "generatedAt": "2026-12-14T04:23:43.386Z",
   "ads": [
     {
       "platform": "Meta",
@@ -763,6 +763,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Hong Kong | Remarketing | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | 2 friends | rt",
+      "type": "DATED SALE",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-11",
       "action": "KEEP ACTIVE",
       "note": ""
     },
