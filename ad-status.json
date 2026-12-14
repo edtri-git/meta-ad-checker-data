@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:23:44.038Z",
+  "generatedAt": "2026-12-14T23:23:43.584Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2335,6 +2335,15 @@
     {
       "platform": "Pinterest",
       "name": "Conversions | Fiji Airways on Sale 30 Oct - 22 Nov | 1",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Conversions | ?????????",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
