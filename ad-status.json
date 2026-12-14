@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:23:49.205Z",
+  "generatedAt": "2026-12-14T20:23:51.229Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2308,6 +2308,15 @@
     {
       "platform": "Pinterest",
       "name": "Consideration Ad | Shades of Fiji Happiness",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Conversions | Fiji Airways on Sale 30 Oct - 22 Nov | 1",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
