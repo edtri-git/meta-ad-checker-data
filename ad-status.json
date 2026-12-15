@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:23:44.530Z",
+  "generatedAt": "2026-12-15T06:23:43.490Z",
   "ads": [
     {
       "platform": "Meta",
@@ -193,6 +193,15 @@
     {
       "platform": "Pinterest",
       "name": "AU to FJ | Be Happy | Vid | Non Sale | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "AU to FJ | Consideration | Non Sale | SIA | Always on | Turtle",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -543,6 +552,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "JP to AU | Non Sale | SIA | Always On | JP",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -711,6 +729,15 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "US to NZ | Global Sale Q4 Oct 2026 | SIA | 14/10/26 - 10/11/26 | RT",
+      "type": "DATED SALE",
+      "startDate": "2026-10-14",
+      "endDate": "2026-11-10",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-11-10 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
