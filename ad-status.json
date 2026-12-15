@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:23:45.686Z",
+  "generatedAt": "2026-12-15T23:23:45.649Z",
   "ads": [
     {
       "platform": "Meta",
@@ -391,6 +391,15 @@
     {
       "platform": "Meta",
       "name": "Australia | Remarketing | Static Ads | Fiji | Flexible | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Australia | Remarketing | Static Ads | Fiji | Flexible | Non Sale | Always On - Copy",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
