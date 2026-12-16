@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:23:43.741Z",
+  "generatedAt": "2026-12-16T21:23:44.879Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2281,6 +2281,15 @@
     {
       "platform": "Meta",
       "name": "United States | Remarketing | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Remarketing | Static Ads | Tourism Fiji | WHCN | Fiji | SIA | Non Sale | Always On | rope swing",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
