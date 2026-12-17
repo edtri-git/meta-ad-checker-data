@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:23:43.523Z",
+  "generatedAt": "2026-12-17T06:23:43.811Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1060,6 +1060,15 @@
       "type": "DATED SALE",
       "startDate": "2026-12-11",
       "endDate": "2027-01-11",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Hong Kong | Remarketing | Static Ads | New Zealand | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -2631,6 +2640,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "AU to FJ | Consideration | Non Sale | SIA | Always on | Paddleboarding",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "AU to FJ | Consideration | Non Sale | Video | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -2736,6 +2754,15 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "AU to FJ | Flash Sale Dec 2026 | SIA | 08/12/26 - 15/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-15",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-15 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
@@ -2937,6 +2964,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "JP to AU | Non Sale | SIA | Always On | JP",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -2997,6 +3033,15 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "NZ to FJ | Flash Sale Dec 2026 | SIA | 08/12/26 - 15/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-15",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-15 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
