@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:23:45.900Z",
+  "generatedAt": "2026-12-18T20:23:45.508Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2065,6 +2065,15 @@
     {
       "platform": "Meta",
       "name": "United States | Advantage+ | Prospecting | Static Ads | Australia | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
