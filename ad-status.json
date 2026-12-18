@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:23:45.041Z",
+  "generatedAt": "2026-12-18T06:23:43.918Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1957,6 +1957,15 @@
     {
       "platform": "Meta",
       "name": "Singapore | Remarketing | Static Ads | Australia | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Singapore | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Couple Beach",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
