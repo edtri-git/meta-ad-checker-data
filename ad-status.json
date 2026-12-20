@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:23:43.506Z",
+  "generatedAt": "2026-12-20T05:23:42.984Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1084,6 +1084,15 @@
     {
       "platform": "Meta",
       "name": "Hong Kong | Advantage+ | Prospecting | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Hong Kong | Remarketing | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
