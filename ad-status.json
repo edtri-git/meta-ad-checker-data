@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:23:44.476Z",
+  "generatedAt": "2026-12-22T23:23:43.592Z",
   "ads": [
     {
       "platform": "Meta",
@@ -859,6 +859,15 @@
     {
       "platform": "Meta",
       "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | 2 bikes",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Beach Couple",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
