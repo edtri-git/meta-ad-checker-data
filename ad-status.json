@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:23:43.811Z",
+  "generatedAt": "2026-12-22T15:23:43.432Z",
   "ads": [
     {
       "platform": "Meta",
@@ -778,6 +778,15 @@
     {
       "platform": "Meta",
       "name": "Canada | Remarketing | Static Ads | Fiji | Tiktok Video 1 | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | New Zealand | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
