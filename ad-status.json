@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:23:42.765Z",
+  "generatedAt": "2026-12-22T06:23:43.210Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1830,6 +1830,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Pacific Islands | Samoa | Prospecting | Static Ads | Multimarket | Carousel | MEA?ALOFA Sale Nov 2026 | start=22-12-26 | end=31-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-31",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Pacific Islands | Samoa | Prospecting | Static Ads | New Zealand | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -1852,6 +1861,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Pacific Islands | Samoa | Remarketing | Static Ads | Multimarket | Carousel | MEA?ALOFA Sale Nov 2026 | start=22-12-26 | end=31-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-31",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -1920,6 +1938,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Pacific Islands | Tonga | Prospecting | Static Ads | Multimarket | Carousel | ME?A?OFA Sale Nov 2026 | start=22-11-26 | end=31-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-31",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Pacific Islands | Tonga | Prospecting | Static Ads | New Zealand | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -1933,6 +1960,15 @@
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Pacific Islands | Tonga | Remarketing | Static Ads | Multimarket | Carousel | ME?A?OFA Sale Nov 2026 | start=22-11-26 | end=31-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-31",
       "action": "KEEP ACTIVE",
       "note": ""
     },
