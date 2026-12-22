@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:23:44.258Z",
+  "generatedAt": "2026-12-22T12:23:43.787Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1758,6 +1758,15 @@
     },
     {
       "platform": "Meta",
+      "name": "Singapore | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "United Kingdom | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -2568,6 +2577,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "AU to US | Global Sale Jan 2025 | SIA | Ends on 15/02/25",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "AU to US | Non Sale | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -2659,6 +2677,15 @@
     {
       "platform": "Pinterest",
       "name": "Consideration Ad | Shades of Fiji Happiness",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "DFW to FJ | Non Sale | July 2025 | Video | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
