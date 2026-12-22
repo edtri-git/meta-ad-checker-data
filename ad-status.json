@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:23:44.078Z",
+  "generatedAt": "2026-12-22T14:23:43.811Z",
   "ads": [
     {
       "platform": "Meta",
@@ -760,6 +760,15 @@
     {
       "platform": "Meta",
       "name": "Canada | Remarketing | Static Ads | Fiji | Netflix Video | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
