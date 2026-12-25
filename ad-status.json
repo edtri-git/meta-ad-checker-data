@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:23:43.666Z",
+  "generatedAt": "2026-12-25T20:23:43.982Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1201,6 +1201,15 @@
     {
       "platform": "Meta",
       "name": "Pacific Islands | Solomon Islands | Prospecting | Static Ads | Australia | Carousel | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Pacific Islands | Solomon Islands | Prospecting | Static Ads | New Zealand | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
