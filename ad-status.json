@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:23:45.127Z",
+  "generatedAt": "2026-12-25T00:23:44.648Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2739,6 +2739,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "AU to FJ | Boxing Day Sale Dec 2026 | SIA | 25/12/26 - 29/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-29",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "AU to FJ | Consideration | Non Sale | Video | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3067,6 +3076,15 @@
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "NZ to FJ | Boxing Day Sale Dec 2026 | SIA | 25/12/26 - 29/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-29",
       "action": "KEEP ACTIVE",
       "note": ""
     },
