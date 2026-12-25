@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:23:43.789Z",
+  "generatedAt": "2026-12-25T19:23:43.666Z",
   "ads": [
     {
       "platform": "Meta",
@@ -975,6 +975,15 @@
     },
     {
       "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | Fiji | Carousel | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-29",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "New Zealand | Reach | Static Ads | Fiji | Flexible | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
       "type": "DATED SALE",
       "startDate": "2026-12-25",
@@ -988,6 +997,15 @@
       "type": "DATED SALE",
       "startDate": "2026-12-25",
       "endDate": "2026-12-29",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
