@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:23:43.768Z",
+  "generatedAt": "2026-12-26T23:23:43.374Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1024,6 +1024,15 @@
       "type": "DATED SALE",
       "startDate": "2026-12-25",
       "endDate": "2026-12-29",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | Hong Kong | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -2173,6 +2182,15 @@
     {
       "platform": "Pinterest",
       "name": "DFW to FJ | Non Sale | July 2025 | Video | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "Drinking Wine - Explore Australia | 2026",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
