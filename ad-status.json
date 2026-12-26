@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:23:50.879Z",
+  "generatedAt": "2026-12-26T00:23:43.093Z",
   "ads": [
     {
       "platform": "Meta",
@@ -985,6 +985,15 @@
     {
       "platform": "Meta",
       "name": "New Zealand | Reach | Static Ads | Fiji | Flexible | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-29",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
       "type": "DATED SALE",
       "startDate": "2026-12-25",
       "endDate": "2026-12-29",
