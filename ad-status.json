@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:23:44.353Z",
+  "generatedAt": "2026-12-27T15:23:43.025Z",
   "ads": [
     {
       "platform": "Meta",
@@ -489,10 +489,28 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Australia | Carousel | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Remarketing | Static Ads | Cart Abandoner | Fiji | SIA | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-29",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -688,6 +706,15 @@
     {
       "platform": "Meta",
       "name": "Hong Kong | Remarketing | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | 2 friends | rt",
+      "type": "DATED SALE",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-11",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Hong Kong | Remarketing | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | couple | rt",
       "type": "DATED SALE",
       "startDate": "2026-12-11",
       "endDate": "2027-01-11",
@@ -1363,6 +1390,15 @@
     {
       "platform": "Meta",
       "name": "United Kingdom | Remarketing | Static Ads | Fiji | Tiktok Video 1 | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United Kingdom | Remarketing | Static Ads | Fiji | Video | Generic Video 2 | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
