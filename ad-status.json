@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:23:43.203Z",
+  "generatedAt": "2026-12-27T22:23:43.520Z",
   "ads": [
     {
       "platform": "Meta",
@@ -508,6 +508,15 @@
     {
       "platform": "Meta",
       "name": "Canada | Remarketing | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-29",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
       "type": "DATED SALE",
       "startDate": "2026-12-25",
       "endDate": "2026-12-29",
