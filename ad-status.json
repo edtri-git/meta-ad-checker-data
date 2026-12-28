@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:23:43.784Z",
+  "generatedAt": "2026-12-28T06:23:44.166Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1066,6 +1066,15 @@
     {
       "platform": "Meta",
       "name": "New Zealand | Reach | Static Ads | Singapore | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | United States | SIA | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
