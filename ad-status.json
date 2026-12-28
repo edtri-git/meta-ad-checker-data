@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:23:43.785Z",
+  "generatedAt": "2026-12-28T01:23:42.962Z",
   "ads": [
     {
       "platform": "Meta",
@@ -538,6 +538,15 @@
       "type": "DATED SALE",
       "startDate": "2026-12-25",
       "endDate": "2026-12-29",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | New Zealand | SIA | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
