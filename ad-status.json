@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:23:43.058Z",
+  "generatedAt": "2026-12-29T06:23:44.699Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2190,6 +2190,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "HOU to FJ | Non Sale | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -2253,12 +2262,30 @@
     },
     {
       "platform": "Pinterest",
+      "name": "NZ to FJ | Awareness | Non Sale | Sep 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "NZ to FJ | Boxing Day Sale Dec 2026 | SIA | 25/12/26 - 29/12/26",
       "type": "DATED SALE",
       "startDate": "2026-12-25",
       "endDate": "2026-12-29",
       "action": "KEEP ACTIVE",
       "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "NZ to FJ | Flash Sale Dec 2026 | SIA | 08/12/26 - 15/12/26",
+      "type": "DATED SALE",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-15",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-15 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
