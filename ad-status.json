@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:23:43.507Z",
+  "generatedAt": "2026-12-30T05:23:46.450Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1024,6 +1024,15 @@
       "type": "DATED SALE",
       "startDate": "2026-12-11",
       "endDate": "2027-01-11",
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Hong Kong | Remarketing | Static Ads | New Zealand | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -2712,6 +2721,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "CA to NZ | TNZ Tourism Nov - Dec 2026 | SIA | 11/11/26 - 04/12/26 | tactical",
+      "type": "DATED SALE",
+      "startDate": "2026-11-11",
+      "endDate": "2026-12-04",
+      "action": "PAUSE",
+      "note": "Sale window ended 2026-12-04 but ad still has recent impressions"
+    },
+    {
+      "platform": "Pinterest",
       "name": "Consideration Ad | Be Fiji Happy",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -2731,6 +2749,15 @@
     {
       "platform": "Pinterest",
       "name": "DFW to FJ | Non Sale | July 2025 | Video | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
