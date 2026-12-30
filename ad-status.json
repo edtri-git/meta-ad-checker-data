@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:23:43.542Z",
+  "generatedAt": "2026-12-30T19:23:42.942Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2835,6 +2835,15 @@
       "endDate": "2026-12-29",
       "action": "PAUSE",
       "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
+    },
+    {
+      "platform": "Pinterest",
+      "name": "CA to FJ | Non Sale | July 2025 | SIA | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
     },
     {
       "platform": "Pinterest",
