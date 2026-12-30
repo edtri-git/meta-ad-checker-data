@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:23:43.881Z",
+  "generatedAt": "2026-12-30T09:23:43.670Z",
   "ads": [
     {
       "platform": "Meta",
@@ -21,15 +21,6 @@
     },
     {
       "platform": "Meta",
-      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On | Experience",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -48,39 +39,12 @@
     },
     {
       "platform": "Meta",
-      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
     },
     {
       "platform": "Meta",
@@ -192,15 +156,6 @@
     },
     {
       "platform": "Meta",
-      "name": "Australia | Reach | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "Australia | Reach | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -210,39 +165,12 @@
     },
     {
       "platform": "Meta",
-      "name": "Australia | Reach | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "Australia | Reach | Static Ads | Fiji | Netflix Video | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Reach | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Reach | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
     },
     {
       "platform": "Meta",
@@ -354,30 +282,12 @@
     },
     {
       "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "Australia | Remarketing | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
     },
     {
       "platform": "Meta",
@@ -405,24 +315,6 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
     },
     {
       "platform": "Meta",
@@ -471,34 +363,7 @@
     },
     {
       "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | Hong Kong | SIA | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | Japan | SIA | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "Australia | Remarketing | Static Ads | Pacific Islands | Carousel | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | Singapore | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -517,15 +382,6 @@
     {
       "platform": "Meta",
       "name": "Australia | Remarketing | Static Ads | Tourism Fiji | WHCN | Fiji | SIA | Non Sale | Always On | 6 sense",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Australia | Remarketing | Static Ads | United States | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -624,7 +480,7 @@
     },
     {
       "platform": "Meta",
-      "name": "Canada | Advantage+ | Prospecting | Static Ads | Australia | Carousel | Always On",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -633,37 +489,118 @@
     },
     {
       "platform": "Meta",
-      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On | Diving",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On | Family",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On | VFR",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Netflix Video | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | 2 bikes",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Beach Couple",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Diving",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Family",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | VFR",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | island",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Advantage+ | Prospecting | Static Ads | Fiji | Tiktok Video 1 | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -705,6 +642,60 @@
     },
     {
       "platform": "Meta",
+      "name": "Canada | Flights | High Networth | Audience Segment | Static Ads | Fiji | Flexible | Non Sale | Always on",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Flights | High Networth | Audience Segment | Static Ads | Fiji | SIA | Non Sale | Always on",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Flights | Short Lead Travellers | Audience Segment | Static Ads | Fiji | Destination | Carousel | Non Sale | Always on",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Flights | Short Lead Travellers | Audience Segment | Static Ads | Fiji | Destination | SIA | Non Sale | Always on",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Flights | VFR | Audience Segment | Static Ads | Fiji | Carousel | Non Sale | Always on",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Flights | VFR | Audience Segment | Static Ads | Fiji | SIA | Non Sale | Always on | island",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "Canada | Reach | Static Ads | Australia | Carousel | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -714,43 +705,7 @@
     },
     {
       "platform": "Meta",
-      "name": "Canada | Reach | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Reach | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Reach | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Reach | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Reach | Static Ads | New Zealand | SIA | Always On",
+      "name": "Canada | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | 2 bikes",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -759,7 +714,25 @@
     },
     {
       "platform": "Meta",
-      "name": "Canada | Remarketing | Static Ads | Australia | Carousel | Always On",
+      "name": "Canada | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | Beach Couple",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | island",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Reach | Static Ads | New Zealand | SIA | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -777,43 +750,7 @@
     },
     {
       "platform": "Meta",
-      "name": "Canada | Remarketing | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Remarketing | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Canada | Remarketing | Static Ads | New Zealand | SIA | Always On",
+      "name": "Canada | Remarketing | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -822,7 +759,34 @@
     },
     {
       "platform": "Meta",
-      "name": "Canada | Remarketing | Static Ads | Pacific Islands | Carousel | Always On",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | 2 bikes",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Beach Couple",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "Canada | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | island",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -939,33 +903,6 @@
     },
     {
       "platform": "Meta",
-      "name": "Hong Kong | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | 2 friends | rt",
-      "type": "DATED SALE",
-      "startDate": "2026-12-11",
-      "endDate": "2027-01-11",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Hong Kong | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | couple | rt",
-      "type": "DATED SALE",
-      "startDate": "2026-12-11",
-      "endDate": "2027-01-11",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Hong Kong | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | culture | rt",
-      "type": "DATED SALE",
-      "startDate": "2026-12-11",
-      "endDate": "2027-01-11",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "Hong Kong | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | family | rt",
       "type": "DATED SALE",
       "startDate": "2026-12-11",
@@ -984,37 +921,10 @@
     },
     {
       "platform": "Meta",
-      "name": "Hong Kong | Advantage+ | Prospecting | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "Hong Kong | Remarketing | Static Ads | Australia | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Hong Kong | Remarketing | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | couple | rt",
-      "type": "DATED SALE",
-      "startDate": "2026-12-11",
-      "endDate": "2027-01-11",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Hong Kong | Remarketing | Static Ads | Fiji | SIA | Chinese New Year Sale Dec 2026 | Start=11-12-26 | End=11-01-27 | culture | rt",
-      "type": "DATED SALE",
-      "startDate": "2026-12-11",
-      "endDate": "2027-01-11",
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -1092,15 +1002,6 @@
     },
     {
       "platform": "Meta",
-      "name": "Japan | Reach | Static Ads | Fiji | SIA | Destination Shift | Non Sale | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "Japan | Reach | Static Ads | Fiji | Video | Destination Shift | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -1146,15 +1047,6 @@
     },
     {
       "platform": "Meta",
-      "name": "New Zealand | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "New Zealand | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -1191,43 +1083,7 @@
     },
     {
       "platform": "Meta",
-      "name": "New Zealand | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "New Zealand | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | 2 Bikes",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Couple Sand",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -1461,43 +1317,7 @@
     },
     {
       "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | Fiji | Carousel | Non Sale | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
       "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | 2 Bikes",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | Couple Sand",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -1515,34 +1335,7 @@
     },
     {
       "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | Fiji | Tiktok Video 1 | Non Sale | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | Fiji | Video | Netflix Video | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Reach | Static Ads | United States | SIA | Non Sale | Always On",
+      "name": "New Zealand | Reach | Static Ads | Hong Kong | SIA | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -1557,42 +1350,6 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Remarketing | Static Ads | Fiji | Carousel | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Remarketing | Static Ads | Fiji | Flexible | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Remarketing | Static Ads | Fiji | SIA | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Remarketing | Static Ads | Fiji | SIA | Boxing Day  Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
     },
     {
       "platform": "Meta",
@@ -1650,15 +1407,6 @@
     },
     {
       "platform": "Meta",
-      "name": "New Zealand | Remarketing | Static Ads | Hong Kong | SIA | Non Sale | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "New Zealand | Remarketing | Static Ads | Japan | SIA | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -1669,15 +1417,6 @@
     {
       "platform": "Meta",
       "name": "New Zealand | Remarketing | Static Ads | Pacific Islands | Carousel | Non Sale | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "New Zealand | Remarketing | Static Ads | Singapore | SIA | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -1768,15 +1507,6 @@
     {
       "platform": "Meta",
       "name": "Pacific Islands | New Caledonia | Prospecting | Static Ads | Carousel | Non Sale | Always On | FR",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Pacific Islands | New Caledonia | Remarketing | Static Ads | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -1911,24 +1641,6 @@
     },
     {
       "platform": "Meta",
-      "name": "Singapore | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | 2 Bikes",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "Singapore | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Couple Beach",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "Singapore | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -1974,15 +1686,6 @@
     },
     {
       "platform": "Meta",
-      "name": "Singapore | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | Intercon",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "United Kingdom | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -2001,25 +1704,7 @@
     },
     {
       "platform": "Meta",
-      "name": "United Kingdom | Remarketing | Static Ads | Fiji | Carousel | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
       "name": "United Kingdom | Remarketing | Static Ads | Fiji | Tiktok Video 1 | Always On",
-      "type": "ALWAYS ON / NON SALE",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "United Kingdom | Remarketing | Static Ads | Fiji | Video | Generic Video 2 | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -2037,37 +1722,127 @@
     },
     {
       "platform": "Meta",
-      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On | Diving",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always On | West",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always on w/ AA | Couples",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Carousel | Non Sale | Always on w/ AA | Family",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Diving",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | Last Minute Travelers",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | West | Couple Sand",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | West | Intercon",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always On | West | Island",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always on | Couples",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | SIA | Non Sale | Always on | Family",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Tiktok Video 1 | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Tiktok Video 1 | Non Sale | Always On | West",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Advantage+ | Prospecting | Static Ads | Fiji | Video | Non Sale | Always On | Diving",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -2100,43 +1875,7 @@
     },
     {
       "platform": "Meta",
-      "name": "United States | Reach | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "United States | Reach | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "United States | Reach | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "United States | Reach | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Meta",
-      "name": "United States | Reach | Static Ads | New Zealand | SIA | Non Sale | Always On",
+      "name": "United States | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | West | 2 Bikes",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -2145,7 +1884,34 @@
     },
     {
       "platform": "Meta",
-      "name": "United States | Remarkerting | Static Ads | Australia | Carousel | Non Sale | Always On",
+      "name": "United States | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | West | Couple Sand",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | West | Intercon",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | West | Island",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Reach | Static Ads | New Zealand | SIA | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -2172,37 +1938,46 @@
     },
     {
       "platform": "Meta",
-      "name": "United States | Remarketing | Static Ads | Fiji | Carousel | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Remarketing | Static Ads | Fiji | Carousel | Non Sale | Always On | West",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "United States | Remarketing | Static Ads | Fiji | Flexible | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | West | 2 Bikes",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "United States | Remarketing | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | dance",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | West | Couple Sand",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
     {
       "platform": "Meta",
-      "name": "United States | Remarketing | Static Ads | Fiji | SIA | Boxing Day Sale Dec 2026 | Start=25-12-26 | End=29-12-26 | villa",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
+      "name": "United States | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | West | Intercon",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Remarketing | Static Ads | Fiji | SIA | Non Sale | Always On | West | Island",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
     },
@@ -2253,6 +2028,51 @@
     },
     {
       "platform": "Meta",
+      "name": "United States | Sales | Static Ads | Fiji | Audience Segment | High Networth | Flexible | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Sales | Static Ads | Fiji | Audience Segment | High Networth | SIA | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Sales | Static Ads | Fiji | Audience Segment | SFO Audience | All SFO | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Sales | Static Ads | Fiji | Audience Segment | SFO Audience | All SFO | SIA | Non Sale | Always On | couple",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United States | Sales | Static Ads | Fiji | Audience Segment | Short Lead Time | Images | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "United States | Sales | Static Ads | Fiji | Audience Segment | VFR Samoa | Carousel | Non Sale | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -2270,45 +2090,9 @@
       "note": ""
     },
     {
-      "platform": "TikTok",
-      "name": "3_XqFvOZu5.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "2_1Q2IcvpW.mp4",
-      "type": "MALFORMED NAME",
-      "startDate": null,
-      "endDate": null,
-      "action": "CHECK NAME",
-      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
-    },
-    {
-      "platform": "TikTok",
-      "name": "2_1Q2IcvpW.mp4_CA to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "download(1)_98M0aIsK.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "US to AU | Gold Coast | Non Sale | 30 sec | Always on_ONLINE_WF_Intbound_FJ - OOL(9.16)_lHc9wdfV.mp4",
-      "type": "EVERGREEN (no date found)",
+      "platform": "Meta",
+      "name": "United States | Sales | Static Ads | Fiji | Audience Segment | VFR | Carousel | Non Sale | Always On",
+      "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
       "action": "KEEP ACTIVE",
@@ -2325,43 +2109,34 @@
     },
     {
       "platform": "TikTok",
+      "name": "2_1Q2IcvpW.mp4",
+      "type": "MALFORMED NAME",
+      "startDate": null,
+      "endDate": null,
+      "action": "CHECK NAME",
+      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
+    },
+    {
+      "platform": "TikTok",
+      "name": "1_mb9ZnwVo.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "3_XqFvOZu5.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
       "name": "3_XqFvOZu5.mp4_CA to FJ | Non Sale | 30 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "download(1)_98M0aIsK.mp4_CA to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "2_1Q2IcvpW.mp4_AU to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "download(1)_98M0aIsK.mp4_US to FJ | Non Sale | 15 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "2_1Q2IcvpW.mp4_AU to AU | Non Sale | 15 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -2379,7 +2154,43 @@
     },
     {
       "platform": "TikTok",
-      "name": "US to FJ | Non Sale | 15 sec | Always on_2_1Q2IcvpW.mp4",
+      "name": "download(1)_98M0aIsK.mp4_CA to FJ | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "US to AU | Gold Coast | Non Sale | 30 sec | Always on_ONLINE_WF_Intbound_FJ - OOL(9.16)_lHc9wdfV.mp4",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "download(1)_98M0aIsK.mp4_NZ to FJ | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "download(1)_98M0aIsK.mp4_US to FJ | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "2_1Q2IcvpW.mp4_AU to FJ | Non Sale | 15 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -2389,6 +2200,42 @@
     {
       "platform": "TikTok",
       "name": "3_XqFvOZu5.mp4_AU to FJ | Non Sale | 30 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "US to FJ | Non Sale | 15 sec | Always on_2_1Q2IcvpW.mp4",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "download(1)_vCXYeHmh.mp4_AU to FJ | Non Sale | 30 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "2_1Q2IcvpW.mp4_AU to AU | Non Sale | 15 sec | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "TikTok",
+      "name": "1_mb9ZnwVo.mp4_AU to FJ | Non Sale | 30 sec | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -2414,24 +2261,6 @@
       "note": ""
     },
     {
-      "platform": "TikTok",
-      "name": "1_mb9ZnwVo.mp4_AU to FJ | Non Sale | 30 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "TikTok",
-      "name": "download(1)_vCXYeHmh.mp4_AU to FJ | Non Sale | 30 sec | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
       "platform": "Pinterest",
       "name": "AU to CA | SIA | Non Sale | Always on",
       "type": "EVERGREEN (no date found)",
@@ -2448,15 +2277,6 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "AU to FJ | Boxing Day Sale Dec 2026 | SIA | 25/12/26 - 29/12/26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
@@ -2658,25 +2478,7 @@
     },
     {
       "platform": "Pinterest",
-      "name": "BAU Holiday Ads 2024",
-      "type": "MALFORMED NAME",
-      "startDate": null,
-      "endDate": null,
-      "action": "CHECK NAME",
-      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
-    },
-    {
-      "platform": "Pinterest",
       "name": "CA to AU | Awareness | Non Sale | Sep 2025 | SIA | Always On",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "CA to FJ | Be Happy | Non Sale | Dec 2026 | Vid | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -2721,24 +2523,6 @@
     },
     {
       "platform": "Pinterest",
-      "name": "CA to FJ | Shades of Happiness | Non Sale | Dec 2026 | Vid | Always on",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "CA to NZ | TNZ Tourism Nov - Dec 2026 | SIA | 11/11/26 - 04/12/26 | tactical",
-      "type": "DATED SALE",
-      "startDate": "2026-11-11",
-      "endDate": "2026-12-04",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-04 but ad still has recent impressions"
-    },
-    {
-      "platform": "Pinterest",
       "name": "Consideration Ad | Be Fiji Happy",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -2763,24 +2547,6 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "Global Sale May 2024",
-      "type": "MALFORMED NAME",
-      "startDate": null,
-      "endDate": null,
-      "action": "CHECK NAME",
-      "note": "No date range and no pipe-delimited structure, looks like a raw filename rather than a proper ad name"
     },
     {
       "platform": "Pinterest",
@@ -2835,24 +2601,6 @@
       "endDate": null,
       "action": "KEEP ACTIVE",
       "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "NZ to FJ | Awareness | Non Sale | Sep 2025 | SIA | Always On",
-      "type": "EVERGREEN (no date found)",
-      "startDate": null,
-      "endDate": null,
-      "action": "KEEP ACTIVE",
-      "note": ""
-    },
-    {
-      "platform": "Pinterest",
-      "name": "NZ to FJ | Boxing Day Sale Dec 2026 | SIA | 25/12/26 - 29/12/26",
-      "type": "DATED SALE",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "action": "PAUSE",
-      "note": "Sale window ended 2026-12-29 but ad still has recent impressions"
     },
     {
       "platform": "Pinterest",
