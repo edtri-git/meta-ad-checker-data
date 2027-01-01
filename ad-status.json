@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:23:43.489Z",
+  "generatedAt": "2027-01-01T03:23:44.112Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2992,6 +2992,15 @@
     {
       "platform": "Pinterest",
       "name": "CA to AU | Awareness | Non Sale | Sep 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "CA to FJ | Non Sale | July 2025 | SIA | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
