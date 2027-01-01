@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:23:44.073Z",
+  "generatedAt": "2027-01-01T07:23:42.985Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1551,6 +1551,15 @@
     },
     {
       "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | 2 Bikes",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
       "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | Couple Sand",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
@@ -2128,6 +2137,15 @@
     {
       "platform": "Meta",
       "name": "United Kingdom | Remarketing | Static Ads | Fiji | Tiktok Video 1 | Always On",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "United Kingdom | Remarketing | Static Ads | Fiji | Video | Generic Video 2 | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
@@ -2793,6 +2811,33 @@
     },
     {
       "platform": "Pinterest",
+      "name": "AU to FJ | Consideration | Non Sale | SIA | Always on | Island",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "AU to FJ | Consideration | Non Sale | SIA | Always on | Paddleboarding",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "AU to FJ | Consideration | Non Sale | SIA | Always on | Turtle",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "AU to FJ | Consideration | Non Sale | Video | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3072,6 +3117,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "JP to AU | Non Sale | SIA | Always On | JP",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3172,6 +3226,15 @@
     {
       "platform": "Pinterest",
       "name": "US to Cairns | Non Sale | Always On",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "US to FJ | Consideration | Non Sale | SIA | Always on | Island",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
