@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:23:45.267Z",
+  "generatedAt": "2027-01-01T23:23:44.264Z",
   "ads": [
     {
       "platform": "Meta",
@@ -1534,6 +1534,15 @@
     {
       "platform": "Meta",
       "name": "New Zealand | Reach | Static Ads | Fiji | SIA | Non Sale | Always On | Island",
+      "type": "ALWAYS ON / NON SALE",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Meta",
+      "name": "New Zealand | Reach | Static Ads | Fiji | Video | Netflix Video | Always On",
       "type": "ALWAYS ON / NON SALE",
       "startDate": null,
       "endDate": null,
