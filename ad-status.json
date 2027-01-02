@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:23:43.808Z",
+  "generatedAt": "2027-01-02T05:23:43.675Z",
   "ads": [
     {
       "platform": "Meta",
@@ -2775,7 +2775,25 @@
     },
     {
       "platform": "Pinterest",
+      "name": "AU to FJ | Be Happy | Non Sale | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "AU to FJ | Consideration | Non Sale | Video | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "AU to FJ | Fiji Airways Marketing | Brand Campaign | Awareness | SIA | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -2901,6 +2919,15 @@
     },
     {
       "platform": "Pinterest",
+      "name": "AU to FJ | Shades of Happiness | Non Sale | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
       "name": "AU to JP | SIA | Non Sale | Always on",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
@@ -3010,6 +3037,15 @@
     {
       "platform": "Pinterest",
       "name": "DFW to FJ | Non Sale | July 2025 | Video | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "DFW to FJ | Performance + | Non Sale | July 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
@@ -3136,6 +3172,15 @@
     {
       "platform": "Pinterest",
       "name": "US to FJ | Non Sale | Oct 2026 | SIA | Always on",
+      "type": "EVERGREEN (no date found)",
+      "startDate": null,
+      "endDate": null,
+      "action": "KEEP ACTIVE",
+      "note": ""
+    },
+    {
+      "platform": "Pinterest",
+      "name": "US to FJ | Performance + | Non Sale | Oct 2025 | SIA | Always On",
       "type": "EVERGREEN (no date found)",
       "startDate": null,
       "endDate": null,
